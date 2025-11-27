@@ -1,0 +1,8 @@
+C:\Users\tanulo\source\repos\dolgozatMark\dolgozatMark\bin\Debug\dolgozatMark.exe.config
+C:\Users\tanulo\source\repos\dolgozatMark\dolgozatMark\bin\Debug\dolgozatMark.exe
+C:\Users\tanulo\source\repos\dolgozatMark\dolgozatMark\bin\Debug\dolgozatMark.pdb
+C:\Users\tanulo\source\repos\dolgozatMark\dolgozatMark\obj\Debug\dolgozatMark.csproj.AssemblyReference.cache
+C:\Users\tanulo\source\repos\dolgozatMark\dolgozatMark\obj\Debug\dolgozatMark.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\source\repos\dolgozatMark\dolgozatMark\obj\Debug\dolgozatMark.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\dolgozatMark\dolgozatMark\obj\Debug\dolgozatMark.exe
+C:\Users\tanulo\source\repos\dolgozatMark\dolgozatMark\obj\Debug\dolgozatMark.pdb
